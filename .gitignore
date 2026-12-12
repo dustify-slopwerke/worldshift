@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+coverage
+playwright-report
+test-results
+
+# generated TypeScript build info
+*.tsbuildinfo
