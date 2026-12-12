@@ -7,6 +7,8 @@ region from red to green by how much of its typical gaming evening overlaps your
 window. It was built for late-night shifts, weekend fleets, and every game where the
 hardest part is finding people online at the same time.
 
+**Hosted instance:** <https://worldshift.dustify.com>
+
 ![Worldshift preview](docs/worldshift-preview.png)
 
 ## What it does
